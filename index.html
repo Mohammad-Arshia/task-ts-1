@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="modules/app.js" defer></script>
+  </head>
+  <body>
+    <main class="task-manager">
+        <header class="header">
+          <div class="header-info">
+            <h1 class="title">My Tasks<span>.</span></h1>
+            <p class="subtitle">Manage your daily tasks</p>
+          </div>
+          <div class="task-count">
+            <span class="total-count">0</span>
+            <span>Tasks</span>
+          </div>
+        </header>
+        <section class="add-task">
+          <form class="task-form">
+            <input
+              class="task-input"
+              type="text"
+              placeholder="Enter a task..."
+              required
+            />
+            <select class="list-task-priority">
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+            <button class="add-task-btn" type="button">Add Task</button>
+          </form>
+        </section>
+          <div class="task-filters">
+            <button class="filter allT active" type="button">
+              All <span class="all-count"></span>
+            </button>
+            <button class="filter activeT" type="button">
+              Active <span class="active-count">0</span>
+            </button>
+            <button class="filter completedT" type="button">
+              Completed <span class="completed-count">0</span>
+            </button>
+          </div>
+          <div class="task-list">
+          </div>
+            <div class="empty-message">
+              <img
+                src="./assets/icons/noTask.svg"
+                alt="No tasks"
+                class="empty-image"
+              />
+              <h3>No task exists.</h3>
+              <p>Add your first task to get started.</p>
+            </div>
+            <div class="notfound-message">
+              <img
+                src="./assets/icons/notFound.svg"
+                alt="No tasks found"
+                class="no-results-image"
+              />
+              <h3>No tasks found</h3>
+              <p>Try another filter.</p>
+            </div>
+    </main>
+  </body>
+</html>
