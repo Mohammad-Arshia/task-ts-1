@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <defs>
+    <linearGradient id="orange" x1="65" y1="35" x2="170" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#FF6900"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="70" y1="45" x2="170" y2="155" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#343434"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="240" height="200" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="120" cy="165" rx="70" ry="10" fill="#FF7800" opacity=".2" filter="url(#glow)"/>
+
+  <path d="M48 39H145L111 82V113L83 128V82L48 39Z" fill="url(#dark)" stroke="#FF902A" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 48H132L105 80H86L60 48Z" fill="#FF850D" opacity=".25"/>
+  <path d="M84 91V119L105 107V91" stroke="#FF9A32" stroke-width="3" stroke-linejoin="round"/>
+
+  <circle cx="148" cy="119" r="37" fill="#FF7800" opacity=".2" filter="url(#glow)"/>
+  <circle cx="148" cy="113" r="29" fill="url(#dark)" stroke="url(#orange)" stroke-width="6"/>
+  <circle cx="148" cy="113" r="19" fill="#181818" stroke="#555" stroke-width="2"/>
+
+  <path d="M169 134L192 157C197 162 190 170 185 165L163 143" fill="url(#orange)" stroke="#FFB347" stroke-width="2" stroke-linecap="round"/>
+
+  <path d="M137 102L159 124M159 102L137 124" stroke="#FF8A24" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M45 115L50 125L60 130L50 135L45 145L40 135L30 130L40 125Z" fill="#FF9A32"/>
+  <path d="M185 46L189 54L197 58L189 62L185 70L181 62L173 58L181 54Z" fill="#FF7900"/>
+
+  <circle cx="65" cy="25" r="4" fill="#FFB347"/>
+  <circle cx="204" cy="102" r="3" fill="#FF9A32"/>
+  <circle cx="64" cy="157" r="3" fill="#FF7900"/>
+</svg>

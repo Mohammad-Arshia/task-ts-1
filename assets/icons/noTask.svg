@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <defs>
+    <linearGradient id="orange" x1="60" y1="30" x2="180" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#FF6A00"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="70" y1="40" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#343434"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="240" height="200" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="120" cy="170" rx="76" ry="12" fill="#FF7900" opacity=".18" filter="url(#glow)"/>
+  <ellipse cx="120" cy="169" rx="65" ry="7" fill="#FF8A00" opacity=".2"/>
+
+  <rect x="61" y="39" width="118" height="128" rx="15" fill="#FF7800" opacity=".2" filter="url(#glow)"/>
+  <rect x="65" y="36" width="110" height="130" rx="14" fill="url(#dark)" stroke="#FF8A24" stroke-width="2"/>
+
+  <path d="M94 36V30C94 24 99 20 105 20H135C141 20 146 24 146 30V36" fill="#242424" stroke="#FF9A32" stroke-width="3"/>
+  <rect x="102" y="27" width="36" height="8" rx="4" fill="url(#orange)"/>
+
+  <circle cx="87" cy="76" r="10" fill="#FF851B"/>
+  <path d="M82 76L86 80L93 71" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M106 74H153" stroke="#777" stroke-width="5" stroke-linecap="round"/>
+  <path d="M106 84H139" stroke="#444" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="87" cy="111" r="10" fill="#252525" stroke="#FF8A24" stroke-width="2"/>
+  <path d="M106 108H153" stroke="#666" stroke-width="5" stroke-linecap="round"/>
+  <path d="M106 118H132" stroke="#444" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="87" cy="145" r="10" fill="#252525" stroke="#FF8A24" stroke-width="2"/>
+  <path d="M106 142H153" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+
+  <path d="M48 54L53 64L63 69L53 74L48 84L43 74L33 69L43 64Z" fill="#FF9A32"/>
+  <path d="M190 99L194 107L202 111L194 115L190 123L186 115L178 111L186 107Z" fill="#FF7900"/>
+  <circle cx="181" cy="48" r="4" fill="#FFB347"/>
+  <circle cx="51" cy="132" r="3" fill="#FF9A32"/>
+</svg>
